@@ -44,6 +44,7 @@ Here are some ideas to get you started:
 | Event Driven Backend starter template | Pull and start building highly scalable event driven backend with MCP extension for your next projects. |
 | [fine-tune-scripts](https://github.com/stackwander/fine-tune-scripts) | Finetune AI Models : Reusable Hugging Face PEFT Lora and QLora finetuning scripts |
 | AI Live Video Object Detection | Live video object detection using local ONNX models: face detection with liveness checks and vehicle detection with ID recognition. |
+| Local Graph RAG | Local GraphRAG starter with LangChain, LangGraph, Neo4j, and Ollama (Llama 3.2 + nomic-embed-text). Next.js Studio imports and versions documents (Docling/OCR) and database rows. Chat streams answers with clickable citations via FastAPI, using hybrid vector and full-text search plus graph traversal. Includes SQLite checkpoints and Docker Compose. |
 
 
 
